@@ -1,0 +1,245 @@
+/* PROJECT SECTION */
+#projects {
+  padding: 160px 10%;
+  background: #fff;
+}
+
+#projects .ui {
+  padding: 100px 10%;
+}
+
+#projects h2 {
+  font-size: 2.8rem;
+  color: rgb(110, 9, 26);
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+}
+
+#projects h2::after {
+  content: "";
+  display: block;
+  width: 60%;
+  height: 4px;
+  background: pink;
+  margin: 10px auto 0;
+  border-radius: 10px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) !important;
+  gap: 30px !important;
+}
+
+.project-card {
+  text-decoration: none !important;
+  color: inherit;
+  height: 250px;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px !important;
+  border-radius: 20px !important;
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    rgb(110, 9, 26),
+    rgb(255, 165, 180)
+  ) !important;
+
+  transition: all 0.5s ease !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.project-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 20px 40px rgba(110, 9, 26, 0.2);
+}
+
+.project-info {
+  z-index: 2;
+  transition: transform 0.4s ease;
+}
+
+.project-info h3 {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.project-info p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+}
+
+.view-link {
+  display: inline-block;
+  color: white;
+  font-weight: bold;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  border-bottom: 2px solid white;
+  padding-bottom: 2px;
+}
+
+.project-card:hover .project-info p {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.project-card::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 150px;
+  height: 150px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  transition: all 0.6s ease;
+}
+
+.project-card:hover::before {
+  transform: scale(2);
+}
+
+/* --- OVERLAY WARNA + THUMBNAIL LOKAL --- */
+
+.project-card {
+  background-size: cover !important;
+  background-position: center !important;
+  background-blend-mode: multiply;
+}
+
+/* --- DESAIN CARD PROJEKNYA --- */
+
+.web .project-card:nth-of-type(1) {
+  background-image:
+    linear-gradient(to top, rgba(110, 9, 26, 0.9), rgba(255, 165, 180, 0.4)),
+    url("../img/web1.png") !important;
+}
+
+.web .project-card:nth-of-type(2) {
+  background-image:
+    linear-gradient(to top, rgba(110, 9, 26, 0.9), rgba(255, 165, 180, 0.4)),
+    url("../img/web2.png") !important;
+}
+
+.web .project-card:nth-of-type(3) {
+  background-image:
+    linear-gradient(to top, rgba(110, 9, 26, 0.9), rgba(255, 165, 180, 0.4)),
+    url("../img/web3.png") !important;
+}
+
+.web .project-card:nth-of-type(4) {
+  background-image:
+    linear-gradient(to top, rgba(110, 9, 26, 0.9), rgba(255, 165, 180, 0.4)),
+    url("../img/web4.png") !important;
+}
+
+.web .project-card:nth-of-type(5) {
+  background-image:
+    linear-gradient(to top, rgba(110, 9, 26, 0.9), rgba(255, 165, 180, 0.4)),
+    url("../img/web5.png") !important;
+}
+
+.web .project-card:nth-of-type(6) {
+  background-image:
+    linear-gradient(to top, rgba(110, 9, 26, 0.9), rgba(255, 165, 180, 0.4)),
+    url("../img/web6.png") !important;
+}
+
+.web .project-card:nth-of-type(7) {
+  background-image:
+    linear-gradient(to top, rgba(110, 9, 26, 0.9), rgba(255, 165, 180, 0.4)),
+    url("../img/web7.png") !important;
+}
+
+.web .project-card:nth-of-type(8) {
+  background-image:
+    linear-gradient(to top, rgba(110, 9, 26, 0.9), rgba(255, 165, 180, 0.4)),
+    url("../img/web8.png") !important;
+}
+
+/* --- PROJEK UI/UX --- */
+
+.ui .project-card:nth-of-type(1) {
+  background-image:
+    linear-gradient(to top, rgba(110, 9, 26, 0.9), rgba(255, 165, 180, 0.4)),
+    url("../img/projek-ui-1.png") !important;
+}
+
+.ui .project-card:nth-of-type(2) {
+  background-image:
+    linear-gradient(to top, rgba(110, 9, 26, 0.9), rgba(255, 165, 180, 0.4)),
+    url("../img/projek-ui-2.png") !important;
+}
+
+.ui .project-card:nth-of-type(3) {
+  background-image:
+    linear-gradient(to top, rgba(110, 9, 26, 0.9), rgba(255, 165, 180, 0.4)),
+    url("../img/projek-ui-3.png") !important;
+}
+
+/* --- RESPONSIVE MOBILE --- */
+@media (max-width: 768px) {
+  #projects {
+    padding: 60px 5%;
+  }
+
+  #projects .ui {
+    padding: 40px 0%;
+  }
+
+  #projects h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    text-align: center;
+    display: block;
+  }
+
+  .project-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) !important;
+    gap: 20px !important;
+  }
+
+  .project-card {
+    height: 180px !important;
+    padding: 20px !important;
+    border-radius: 15px !important;
+  }
+
+  .project-info h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+  }
+
+  .project-info p {
+    font-size: 0.8rem;
+    opacity: 1;
+    transform: translateY(0);
+    line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .view-link {
+    font-size: 0.7rem;
+    margin-top: 5px;
+  }
+
+  .project-card::before {
+    width: 80px;
+    height: 80px;
+    top: -20px;
+    right: -20px;
+  }
+}
